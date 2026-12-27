@@ -1,0 +1,16 @@
+E:\.Net\Day4Assignment\Day4Assignment\bin\Debug\net10.0\Day4Assignment.exe
+E:\.Net\Day4Assignment\Day4Assignment\bin\Debug\net10.0\Day4Assignment.deps.json
+E:\.Net\Day4Assignment\Day4Assignment\bin\Debug\net10.0\Day4Assignment.runtimeconfig.json
+E:\.Net\Day4Assignment\Day4Assignment\bin\Debug\net10.0\Day4Assignment.runtimeconfig.dev.json
+E:\.Net\Day4Assignment\Day4Assignment\bin\Debug\net10.0\Day4Assignment.dll
+E:\.Net\Day4Assignment\Day4Assignment\bin\Debug\net10.0\Day4Assignment.pdb
+E:\.Net\Day4Assignment\Day4Assignment\obj\Debug\net10.0\Day4Assignment.GeneratedMSBuildEditorConfig.editorconfig
+E:\.Net\Day4Assignment\Day4Assignment\obj\Debug\net10.0\Day4Assignment.AssemblyInfoInputs.cache
+E:\.Net\Day4Assignment\Day4Assignment\obj\Debug\net10.0\Day4Assignment.AssemblyInfo.cs
+E:\.Net\Day4Assignment\Day4Assignment\obj\Debug\net10.0\Day4Assignment.csproj.CoreCompileInputs.cache
+E:\.Net\Day4Assignment\Day4Assignment\obj\Debug\net10.0\Day4Assignment.dll
+E:\.Net\Day4Assignment\Day4Assignment\obj\Debug\net10.0\refint\Day4Assignment.dll
+E:\.Net\Day4Assignment\Day4Assignment\obj\Debug\net10.0\Day4Assignment.pdb
+E:\.Net\Day4Assignment\Day4Assignment\obj\Debug\net10.0\Day4Assignment.genruntimeconfig.cache
+E:\.Net\Day4Assignment\Day4Assignment\obj\Debug\net10.0\ref\Day4Assignment.dll
+E:\.Net\Day4Assignment\Day4Assignment\obj\Debug\net10.0\Day4Assi.2765D29E.Up2Date
